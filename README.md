@@ -1,4 +1,4 @@
-*Understanding potential collider bias in external validity analysis depending on types of effect measure modifiers*. Manke-Reimers F, Brugger V, Webster-Clark M. 2026. accepted manuscript, Epidemiology
+Manke-Reimers, F., Brugger, V., & Webster-Clark, M. (2026). Understanding Potential Collider Bias in External Validity Analysis Depending on Types of Effect Measure Modifiers. *Epidemiology*, 38(1), 19–28. https://doi.org/10.1097/EDE.0000000000002048
 
 R code for the simulated examples
 
